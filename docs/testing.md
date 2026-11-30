@@ -14,7 +14,7 @@ things Mudlet rejects, so check with `luajit` rather than `lua`.
 
 ## What it covers
 
-- **The transcription.** 77 names, ten headings, the per-heading counts the
+- **The transcription.** 88 names, ten headings, the per-heading counts the
   captures printed, and every heading in `CATEGORY_ORDER` actually used. Two-word
   names (`myrrh gum`, `wyrm tongue`, `blue ink`) are checked by name, being the
   easy thing to lose.
