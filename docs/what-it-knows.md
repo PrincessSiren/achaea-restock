@@ -18,14 +18,18 @@ Minerals
 [   85] bisemutum              [  378] calcite                [ 1000] ferrum
 ```
 
-`M.CATEGORY` is a transcription of such listings — 77 names under ten
-headings, captured 18th September, 15th October and 19th October 2026. None is
+`M.CATEGORY` is a transcription of such listings — 88 names under ten
+headings, captured 18th September, 15th October, 19th October and 30th
+November 2026. None is
 a superset of another: kelp and irid were held the first time and not after,
 and health was held until the third, and each was simply not listed once gone.
 That is also the best evidence on file that an item at zero drops out of the
 listing, which is why a `List` replaces rather than merges. The third listing
 added `rawstone` under Commodities, which a `restock diag` the same day showed
-GMCP sending under that name at the listed amount. `M.CATEGORY_ORDER` is the
+GMCP sending under that name at the listed amount. The fourth added the
+eleven minerals not held before, which completed all twenty-one; each was
+under Minerals at 75, and `restock diag` named the same eleven at 75.
+`M.CATEGORY_ORDER` is the
 game's own order, which the reports walk rather than sorting, so the output
 reads the way `RIFT` does.
 

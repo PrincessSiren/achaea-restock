@@ -82,10 +82,11 @@ lists every mineral as a short name and a description, `Stannum` for "a stannum
 flake", and its twenty-one are exactly the twenty-one here. When the pairs were
 first written, twelve of them had never been seen in the rift, so their names
 were the scroll's, lowercased, and the report marked them with a `?`. 18.5.1
-took the guesswork out. Each of the ten minerals held so far reached GMCP
-under its short name, including stannum, which was bought on 15th October
-2026 to test exactly that. So the `?` is gone, and the harness holds `M.CURES`
-to the short-name list both ways.
+took the guesswork out. Stannum, bought on 15th October 2026 to test exactly
+that, reached GMCP under its short name, and so did every mineral held since.
+By 30th November 2026 all twenty-one had been held, the last eleven at 75
+each, and each arrived under 18.5.1's name. So the `?` is gone, and the harness
+holds `M.CURES` to the short-name list both ways.
 
 That is not the same as every name lining up everywhere. `HELP 18.5 Plants and
 Herbs` gives the herbs' short names too, and two differ from what the listing

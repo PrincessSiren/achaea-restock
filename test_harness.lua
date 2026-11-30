@@ -108,8 +108,9 @@ do
         total = total + 1
     end
     -- 56 from the September listing, 19 more from October's first,
-    -- stannum from October's last, and rawstone from the 19th's.
-    eq(total, 77, "77 names transcribed from RIFT listings")
+    -- stannum from October's last, rawstone from the 19th's, and the
+    -- eleven minerals never held before from 30th November's.
+    eq(total, 88, "88 names transcribed from RIFT listings")
     for _, head in ipairs(M.CATEGORY_ORDER) do
         ok(used[head], "heading has at least one name: " .. head)
         used[head] = nil
@@ -120,7 +121,7 @@ do
     -- superset of another: kelp and irid were held in September and not in
     -- October, health not on the 19th, which is why the union is counted.
     local want = {
-        Herbs = 21, Minerals = 10, Elixirs = 7, Salves = 5, Inks = 6,
+        Herbs = 21, Minerals = 21, Elixirs = 7, Salves = 5, Inks = 6,
         Reagent = 3, Ingredients = 6, Commodities = 17, Shipcomm = 1,
         Misc = 1,
     }
@@ -157,11 +158,10 @@ do
         -- Every herb is one a listing has shown under Herbs. That is what
         -- makes the rift's short names (ash, elm, irid, pear) safe to use.
         eq(M.CATEGORY[herb], "Herbs", "the cure herb is a rift herb: " .. herb)
-        -- A mineral is either one a listing has shown under Minerals or one
-        -- no listing has shown at all -- never a name filed somewhere else.
-        local filed = M.CATEGORY[mineral]
-        ok(filed == nil or filed == "Minerals",
-            "the cure mineral is not filed under another heading: " .. mineral)
+        -- Every mineral is one a listing has shown under Minerals: all
+        -- twenty-one have been held, the last eleven on 30th November 2026.
+        eq(M.CATEGORY[mineral], "Minerals",
+            "the cure mineral is a rift mineral: " .. mineral)
     end
     for mineral, n in pairs(minerals) do
         eq(n, 1, "each mineral pairs once: " .. mineral)
@@ -171,8 +171,9 @@ do
     end
     eq(herbs.burdock, nil, "burdock is not in 13.7.1, so it pairs with nothing")
 
-    -- Every mineral the listings have shown is in a pair. Ten of them; if an
-    -- eleventh appears under Minerals and is not a cure, this is where it shows.
+    -- Every mineral the listings have shown is in a pair, and since 30th
+    -- November that is all twenty-one. If a twenty-second appears under
+    -- Minerals and is not a cure, this is where it shows.
     local seen = 0
     for name, category in pairs(M.CATEGORY) do
         if category == "Minerals" then
@@ -180,7 +181,7 @@ do
             ok(minerals[name], "a listed mineral is in a pair: " .. name)
         end
     end
-    eq(seen, 10, "ten minerals seen in a listing")
+    eq(seen, 21, "all twenty-one minerals seen in a listing")
 
     -- HELP 18.5.1 lists every mineral by a short name, and M.CURES is held
     -- to that list both ways: each pair's mineral is a short name, and each
