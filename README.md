@@ -38,6 +38,18 @@ restock cures herbs
 restock
 ```
 
+It is also worth turning on the game's own zero listing:
+
+```
+CONFIG RIFTSHOWZEROS ON
+```
+
+The game's help for it reads "Removing all of an item from the rift will
+display a zero quantity." So an item you ran out of stays in `RIFT` at 0
+instead of disappearing, and you can still see what you used to carry. The
+package does not need it, and an item target already reports an empty item as
+none held.
+
 A release is one pinned version: it is tagged `v<version>`, the `.mpackage`
 attached to it is built from that tag, and `restock help` prints the same
 version back. The version alone cannot tell you whether Mudlet is running what
